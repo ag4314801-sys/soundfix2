@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.kanishk.fix.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "EquipmentSoundFixMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
