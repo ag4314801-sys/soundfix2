@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "armorsoundfix",
+  "version": "${version}",
+  "name": "Armor Sound Fix",
+  "description": "Fixes ViaVersion chestplate and elytra re-equip sound spam on 1.21+ servers.",
+  "authors": [
+    "Kanishk"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "armorsoundfix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.16.5"
+  }
+}
